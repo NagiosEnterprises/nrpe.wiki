@@ -33,14 +33,12 @@ NRPE is written for Unix-like systems. It should configure, compile, install and
 
 ## How to install
 In most cases, simply do:
-```
-      ./configure
+```      ./configure
       make all
       make install-groups-users
       make install
       make install-config
-      make install-init
-```
+      make install-init```
 The last one can also be `make install-inetd` to run it on-demand.
 
 ## How to get help
