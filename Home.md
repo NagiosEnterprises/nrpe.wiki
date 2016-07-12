@@ -45,6 +45,6 @@ In most cases, simply do:
 The last one can also be `make install-inetd` to run it on-demand.
 
 ## How to get help
-The best place for help is in the [Nagios core support forum](https://support.nagios.com/forum/viewforum.php?f=7)
+The best place for help is in the [Nagios core support forum](https://support.nagios.com/forum/viewforum.php?f=7) or the [plugins forum](https://support.nagios.com/forum/viewforum.php?f=35)
 
-There are also some Knowledge Base articles in the [NRPE Category](https://support.nagios.com/kb/category.php?id=10)
+There are also some Knowledge Base articles in the [NRPE category](https://support.nagios.com/kb/category.php?id=10)
