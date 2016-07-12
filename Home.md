@@ -38,7 +38,8 @@ In most cases, simply do:
       make install-groups-users
       make install
       make install-config
-      make install-init```
+      make install-init
+```
 
 The last one can also be `make install-inetd` to run it on-demand.
 
