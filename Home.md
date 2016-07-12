@@ -1,12 +1,12 @@
 # NRPE Wiki
 
 ## Page Contents
-1. [Current Version](#vers)
-2. [What makes 3.0 better than 2.15?](#better)
-3. [Where is it?](#where)
-4. [What Platforms does it run on?](#platforms)
-5. [How to install](#install)
-6. [How to get help](#help)
+1. [Current Version](#user-content-current-version)
+2. [What makes 3.0 better than 2.15?](#user-content-what-makes-30-better-than-215)
+3. [Where is it?](#user-content-where-is-it)
+4. [What Platforms does it run on?](#user-content-what-platforms-does-it-run-on)
+5. [How to install](#user-content-how-to-install)
+6. [How to get help](#user-content-how-to-get-help)
 
 <h2 id="vers">Current Version</h2>
 The current version of NRPE is 3.0. It was released on July 12, 2016.
