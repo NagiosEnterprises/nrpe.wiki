@@ -39,6 +39,7 @@ In most cases, simply do:
       make install
       make install-config
       make install-init```
+
 The last one can also be `make install-inetd` to run it on-demand.
 
 ## How to get help
