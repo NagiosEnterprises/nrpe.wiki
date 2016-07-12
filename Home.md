@@ -18,6 +18,7 @@ The current version of NRPE is 3.0. It was released on July 12, 2016.
 * "make install" commands expanded to be able to create users and groups
 * Should now configure, compile, install and run on many more systems, including most Linux distributions, BSD, OS X, AIX, HP-UX and Solaris
 * The "-t <seconds>:<status>" format used by most other plugins can now be used by check_nrpe also
+* Lots of bug fixes
 
 ## Where is it?
 Um, you're on the NRPE github page, so you should be able to find it. Oh, alright -- You can download a [zip version](https://github.com/NagiosEnterprises/nrpe/archive/nrpe-3.0.zip) or a [tar.gz version](https://github.com/NagiosEnterprises/nrpe/archive/nrpe-3.0.tar.gz)
