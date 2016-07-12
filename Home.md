@@ -1,9 +1,17 @@
 # NRPE Wiki
 
-## Current Version
+## Page Contents
+1. [Current Version](#vers)
+2. [What makes 3.0 better than 2.15?](#better)
+3. [Where is it?](#where)
+4. [What Platforms does it run on?](#platforms)
+5. [How to install](#install)
+6. [How to get help](#help)
+
+<h2 id="vers">Current Version</h2>
 The current version of NRPE is 3.0. It was released on July 12, 2016.
 
-## What makes 3.0 better than 2.15?
+<h2 id="better">What makes 3.0 better than 2.15?</h2>
 * Two security holes have been closed
 * Improvements to signal handling so the program is more stable
 * Fixes to several issues that could cause the program to crash, or not start up
@@ -20,10 +28,10 @@ The current version of NRPE is 3.0. It was released on July 12, 2016.
 * The "-t <seconds>:<status>" format used by most other plugins can now be used by check_nrpe also
 * Lots of bug fixes
 
-## Where is it?
+<h2 id="where">Where is it?</h2>
 Um, you're on the NRPE github page, so you should be able to find it. Oh, alright -- You can download a [zip version](https://github.com/NagiosEnterprises/nrpe/archive/nrpe-3.0.zip) or a [tar.gz version](https://github.com/NagiosEnterprises/nrpe/archive/nrpe-3.0.tar.gz)
 
-## What Platforms does it run on?
+<h2 id="platform">What Platforms does it run on?</h2>
 NRPE is written for Unix-like systems. It should configure, compile, install and run with little or no trouble on:
 * Linux (Any distribution moderately recent)
 * BSD - FreeBSD, OpenBSD, NetBSD
@@ -32,7 +40,7 @@ NRPE is written for Unix-like systems. It should configure, compile, install and
 * HP-UX 11
 * AIX 7
 
-## How to install
+<h2 id="install">How to install</h2>
 In most cases, simply do:
 ```
       ./configure
@@ -45,7 +53,7 @@ In most cases, simply do:
 
 The last one can also be `make install-inetd` to run it on-demand.
 
-## How to get help
+<h2 id="help">How to get help</h2>
 The best place for help is in the [Nagios core support forum](https://support.nagios.com/forum/viewforum.php?f=7) or the [plugins forum](https://support.nagios.com/forum/viewforum.php?f=35)
 
 There are also some Knowledge Base articles in the [NRPE category](https://support.nagios.com/kb/category.php?id=10). In particular, check out:
