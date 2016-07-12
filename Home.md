@@ -33,7 +33,8 @@ NRPE is written for Unix-like systems. It should configure, compile, install and
 
 ## How to install
 In most cases, simply do:
-```      ./configure
+```
+      ./configure
       make all
       make install-groups-users
       make install
