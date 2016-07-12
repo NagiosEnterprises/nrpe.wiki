@@ -20,7 +20,7 @@ The current version of NRPE is 3.0. It was released on July 12, 2016.
 * The "-t <seconds>:<status>" format used by most other plugins can now be used by check_nrpe also
 
 ## Where is it?
-Um, you're on the NRPE github page, so you should be able to find it. Oh, alright -- You can download a [zip version](https://github.com/NagiosEnterprises/nrpe/archive/nrpe-3.0.zip) or a [tar.gz version](https://github.com/NagiosEnterprises/nrpe/archive/nrpe-3.0.zip)
+Um, you're on the NRPE github page, so you should be able to find it. Oh, alright -- You can download a [zip version](https://github.com/NagiosEnterprises/nrpe/archive/nrpe-3.0.zip) or a [tar.gz version](https://github.com/NagiosEnterprises/nrpe/archive/nrpe-3.0.tar.gz)
 
 ## What Platforms does it run on?
 NRPE is written for Unix-like systems. It should configure, compile, install and run with little or no trouble on:
