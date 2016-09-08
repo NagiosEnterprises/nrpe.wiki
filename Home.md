@@ -9,7 +9,7 @@
 6. [How to get help](#user-content-how-to-get-help)
 
 <h2 id="vers">Current Version</h2>
-The current version of NRPE is 3.0. It was released on July 12, 2016.
+The current version of NRPE is 3.0.1. It was released on September 8, 2016.
 
 <h2 id="better">What makes 3.0 better than 2.15?</h2>
 * Two security holes have been closed
