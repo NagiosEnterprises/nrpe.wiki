@@ -29,7 +29,7 @@ The current version of NRPE is 3.0.1. It was released on September 8, 2016.
 * Lots of bug fixes
 
 <h2 id="where">Where is it?</h2>
-Um, you're on the NRPE github page, so you should be able to find it. Oh, alright -- You can download a [zip version](https://github.com/NagiosEnterprises/nrpe/archive/nrpe-3.0.zip) or a [tar.gz version](https://github.com/NagiosEnterprises/nrpe/archive/nrpe-3.0.tar.gz)
+Um, you're on the NRPE github page, so you should be able to find it. Oh, alright -- You can download a [zip version](https://github.com/NagiosEnterprises/nrpe/archive/nrpe-3.0.1,zip) or a [tar.gz version](https://github.com/NagiosEnterprises/nrpe/releases/download/3.0.1/nrpe-3.0.1.tar.gz)
 
 <h2 id="platform">What Platforms does it run on?</h2>
 NRPE is written for Unix-like systems. It should configure, compile, install and run with little or no trouble on:
