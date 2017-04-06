@@ -12,6 +12,7 @@
 The current version of NRPE is 3.0.1. It was released on September 8, 2016.
 
 <h2 id="better">What makes 3.0 better than 2.15?</h2>
+
 * Two security holes have been closed
 * Improvements to signal handling so the program is more stable
 * Fixes to several issues that could cause the program to crash, or not start up
