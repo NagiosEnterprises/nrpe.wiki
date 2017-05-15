@@ -64,9 +64,9 @@ The last one can also be `make install-inetd` to run it on-demand.
 The best place for help is in the [Nagios core support forum](https://support.nagios.com/forum/viewforum.php?f=7) or the [plugins forum](https://support.nagios.com/forum/viewforum.php?f=35)
 
 There are also some Knowledge Base articles in the [NRPE category](https://support.nagios.com/kb/category.php?id=10). In particular, check out:
-* [NRPE - How To Install NRPE v3 From Source](https://support.nagios.com/kb/admin/edit-article.php?aid=515)
-* [NRPE - Upgrading To NRPE v3 From Source](https://support.nagios.com/kb/admin/edit-article.php?aid=520)
-* [NRPE - v3 Enhanced Security](https://support.nagios.com/kb/admin/edit-article.php?aid=519)
-* [NRPE - Packet Size Explained](https://support.nagios.com/kb/admin/edit-article.php?aid=518)
-* [NRPE - v3 check_nrpe Config File](https://support.nagios.com/kb/admin/edit-article.php?aid=517)
-* [NRPE - v3 Compatibility With Previous Versions](https://support.nagios.com/kb/admin/edit-article.php?aid=516)
+* [NRPE - How To Install NRPE v3 From Source](https://support.nagios.com/kb/article.php?id=515)
+* [NRPE - Upgrading To NRPE v3 From Source](https://support.nagios.com/kb/article.php?id=520)
+* [NRPE - v3 Enhanced Security](https://support.nagios.com/kb/article.php?id=519)
+* [NRPE - Packet Size Explained](https://support.nagios.com/kb/article.php?id=518)
+* [NRPE - v3 check_nrpe Config File](https://support.nagios.com/kb/article.php?id=517)
+* [NRPE - v3 Compatibility With Previous Versions](https://support.nagios.com/kb/article.php?id=516)
